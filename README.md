@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 12,892 · **Forks**: 335 · **Open issues**: 257 · **Contributors**: 96
+- **Stars**: 12,912 · **Forks**: 335 · **Open issues**: 257 · **Contributors**: 96
 
 ## Totals (cumulative)
 
-- **Releases**: 53 · **Merged PRs**: 304 · **Open PRs**: 9 · **Closed issues**: 252 · **Open issues**: 5 · **Commits**: 658
+- **Releases**: 53 · **Merged PRs**: 304 · **Open PRs**: 10 · **Closed issues**: 252 · **Open issues**: 5 · **Commits**: 658
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 1 | 7 | 7 | 2 | 0 | 7 |
-| last60d | 2026-10-06 | 2 | 15 | 8 | 4 | 0 | 18 |
-| 90d | 2026-09-06 | 3 | 23 | 8 | 6 | 0 | 25 |
-| last180d | 2026-06-08 | 4 | 46 | 8 | 9 | 1 | 56 |
-| 360d | 2025-12-10 | 5 | 62 | 8 | 16 | 3 | 85 |
-| last720d | 2024-12-15 | 10 | 105 | 9 | 51 | 5 | 137 |
+| 30d | 2026-11-06 | 1 | 7 | 8 | 2 | 0 | 7 |
+| last60d | 2026-10-07 | 2 | 15 | 9 | 4 | 0 | 18 |
+| 90d | 2026-09-07 | 3 | 23 | 9 | 6 | 0 | 25 |
+| last180d | 2026-06-09 | 4 | 46 | 9 | 9 | 1 | 56 |
+| 360d | 2025-12-11 | 5 | 62 | 9 | 16 | 3 | 85 |
+| last720d | 2024-12-16 | 10 | 105 | 10 | 51 | 5 | 137 |
 
 ## Release assets
 
@@ -96,4 +96,4 @@ Install metadata for dust lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T07:30:14Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T07:17:51Z._
