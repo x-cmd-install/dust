@@ -14,15 +14,15 @@ x install dust
 
 ## Code insight
 
-Total: **4,860** lines of code across **26** files in the top 5 languages.
+Total: **5,411** lines of code across **26** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 4,052 | 436 | 590 | 17 |
+| Rust | 4,595 | 500 | 644 | 17 |
 | Sh | 231 | 36 | 53 | 4 |
 | Bash | 212 | 0 | 3 | 1 |
-| PowerShell | 116 | 3 | 9 | 2 |
-| Toml | 100 | 14 | 24 | 2 |
+| PowerShell | 117 | 3 | 9 | 2 |
+| Toml | 105 | 19 | 27 | 2 |
 
 ## OpenSSF Scorecard
 
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.2.8` (2026-11-25)
-- **Last commit**: 2026-11-25
+- **Last commit**: 2026-12-23
 - **Assets in release**: 18
 
 ## Popularity
 
-- **Stars**: 12,860 · **Forks**: 342 · **Open issues**: 257 · **Contributors**: 96
+- **Stars**: 12,860 · **Forks**: 341 · **Open issues**: 257 · **Contributors**: 100
 
 ## Totals (cumulative)
 
-- **Releases**: 53 · **Merged PRs**: 304 · **Open PRs**: 17 · **Closed issues**: 252 · **Open issues**: 5 · **Commits**: 658
+- **Releases**: 53 · **Merged PRs**: 310 · **Open PRs**: 12 · **Closed issues**: 253 · **Open issues**: 4 · **Commits**: 666
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 1 | 4 | 14 | 0 | 0 | 0 |
-| last60d | 2026-10-24 | 2 | 13 | 15 | 4 | 0 | 13 |
-| 90d | 2026-09-24 | 2 | 17 | 15 | 6 | 0 | 20 |
-| last180d | 2026-06-26 | 4 | 45 | 16 | 9 | 1 | 55 |
-| 360d | 2025-12-28 | 5 | 62 | 16 | 14 | 2 | 85 |
-| last720d | 2025-01-02 | 10 | 103 | 17 | 50 | 5 | 137 |
+| 30d | 2026-11-24 | 1 | 7 | 11 | 0 | 0 | 3 |
+| last60d | 2026-10-25 | 2 | 18 | 11 | 4 | 0 | 20 |
+| 90d | 2026-09-25 | 2 | 22 | 11 | 6 | 0 | 27 |
+| last180d | 2026-06-27 | 4 | 51 | 11 | 10 | 0 | 63 |
+| 360d | 2025-12-29 | 5 | 68 | 11 | 15 | 1 | 93 |
+| last720d | 2025-01-03 | 10 | 109 | 12 | 51 | 4 | 145 |
 
 ## Release assets
 
@@ -96,4 +96,4 @@ Install metadata for dust lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T05:50:40Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T05:59:58Z._
